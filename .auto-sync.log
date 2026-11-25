@@ -888,3 +888,16 @@ Everything up-to-date
 +                        ~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (fatal: unable t...ost: github.com:String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
+[2026-11-26 00:49:14] ERROR push failed.
+[2026-11-26 00:49:14] git : remote: Internal Server Error        
+”­¶êŠ C:\Users\hajih\dotfiles\scripts\auto-sync-all.ps1:99 •¶Žš:20
++         $pushOut = git push 2>&1
++                    ~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (remote: Internal Server Error        :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+remote: Request ID 54D9:3F29AB:ADB7A2:104CDC0:6B070378        
+remote: Time 2026-11-25T15:49:13Z
+To https://github.com/ayamenui/timecard.git
+ ! [remote rejected] main -> main (Internal Server Error)
+error: failed to push some refs to 'https://github.com/ayamenui/timecard.git'
