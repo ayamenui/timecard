@@ -978,3 +978,10 @@ error: failed to push some refs to 'https://github.com/ayamenui/timecard.git'
 [2026-12-10 17:19:45] Pushed changes.
 [2026-12-10 17:30:53] Pushed changes.
 [2026-12-10 17:44:40] Pushed changes.
+[2026-12-12 11:04:22] ERROR pull --rebase failed (even after include-untracked stash)
+[2026-12-12 11:22:16] git : fatal: unable to access 'https://github.com/ayamenui/timecard.git/': Could not resolve host: github.com
+”­¶êŠ C:\Users\hajih\dotfiles\scripts\auto-sync-all.ps1:75 •¶Žš:24
++             $pullOut = git pull --rebase 2>&1
++                        ~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (fatal: unable t...ost: github.com:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
